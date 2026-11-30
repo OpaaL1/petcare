@@ -4,7 +4,7 @@
     <h3>Edit Pemilik</h3>
     <div class="card">
         <div class="card-body">
-            <form action="{{ route('owners.update'), $owner }}" method="POST">
+            <form action="{{ route('owners.update', $owner) }}" method="POST">
                 @method('PUT')
                 @include('owners._form')
             </form>

@@ -4,7 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\Owner;
 use Illuminate\Http\Request;
-use illuminate\validation\Rule;
+use Illuminate\Validation\Rule;
 
 class OwnerController extends Controller
 {
