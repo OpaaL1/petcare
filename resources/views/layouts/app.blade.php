@@ -36,6 +36,8 @@
                             <li class="nav-item"><a class="nav-link" href="{{ route('services.index') }}">Layanan</a></li>
                         
                             <li class="nav-item"><a class="nav-link" href="{{ route('pets.index') }}">Hewan</a></li>
+
+                            <li class="nav-item"><a class="nav-link" href="{{ route('appointments.index') }}">Jadwal Pertemuan</a></li>
                         @endauth
                     </ul>
 
