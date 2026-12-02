@@ -18,18 +18,6 @@ Aplikasi ini dibuat sebagai Tugas Pengganti UTS: Pembuatan Aplikasi Web Mengguna
 - **Dashboard**: ringkasan jumlah data, hewan terbaru, dan jadwal yang masih pending.
 - **Validasi input** pada semua form, proteksi **CSRF**, dan pagination.
 
-## Database
-
-Tabel utama aplikasi: `users`, `owners`, `pets`, `services`, `appointments`.
-
-Relasi:
-
-- Satu `owner` memiliki banyak `pet` (one to many).
-- Satu `pet` dapat memiliki banyak `appointment`.
-- Satu `service` dapat dipakai pada banyak `appointment`.
-
-Tabel lain di database (`migrations`, `sessions`, `cache`, `jobs`, dan sebagainya) adalah tabel sistem bawaan Laravel.
-
 ## Teknologi yang Digunakan
 
 - Laravel 13
