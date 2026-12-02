@@ -16,7 +16,7 @@
                 <table class="table table-striped align-middle">
                     <thead>
                         <tr>
-                            <th>#</th><th>nama</th><th>jenis</th><th>Ras</th>
+                            <th>No</th><th>nama</th><th>jenis</th><th>Ras</th>
                             <th>kelamin</th><th>Berat</th><th>Pemilik</th><th>Aksi</th>
                         </tr>
                     </thead>
